@@ -1,2 +1,33 @@
-# alderbrook-university-it-lab
-Beginner Windows Server administration lab for a fictional university, covering Active Directory, networking, permissions, troubleshooting, and PowerShell.
+# Alderbrook University IT Administration Lab
+
+## Overview
+I am building an IT administration lab for Alderbrook University,
+a fictional university, to practice system administration.
+
+The lab will simulate managing university accounts, controlling
+access to resources, and troubleshooting common IT problems.
+
+## Environment
+- Platform: UTM on an Apple silicon Mac
+- Method: x86_64 emulation
+- Server VM: AU-DC01
+- Operating system: Windows Server 2022 Evaluation
+- VM resources: 4 GB RAM, 80 GiB virtual disk
+
+## Current progress
+- [x] Installed UTM
+- [x] Downloaded the Windows Server installation ISO
+- [x] Created the server VM
+- [ ] Installed Windows Server
+- [ ] Configured Active Directory and DNS
+- [ ] Created fictional university users and groups
+- [ ] Configured and tested folder permissions
+- [ ] Documented troubleshooting exercises
+- [ ] Completed a PowerShell automation task
+
+## Documentation
+- [VM setup](docs/01-vm-setup.md)
+
+## Scope
+This is a personal learning lab using fictional information.
+It is not a production university environment.
