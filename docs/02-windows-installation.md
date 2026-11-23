@@ -18,6 +18,16 @@ network connectivity before configuring Active Directory.
 7. Left the computer in WORKGROUP because the university domain
    has not been created yet.
 
+## Installation verification
+
+Successfully signed in as Administrator and opened Server Manager.
+
+<img width="820" height="678" alt="ServerManagerScreenshot" src="https://github.com/user-attachments/assets/fad96e64-128e-404d-96c3-c7e821b9bacd" />
+
+*Server Manager after the initial Windows Server installation,
+before configuring Active Directory and DNS.*
+
+
 ## Network checks
 
 Ran these commands in Windows PowerShell:
