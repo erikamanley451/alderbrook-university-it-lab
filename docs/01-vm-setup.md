@@ -25,9 +25,9 @@ The VM has 4 GB of RAM to start, leaving memory available for macOS.
 The virtual disk provides room for Windows and lab files.
 
 ## Verification
-The VM appears in UTM as AU-DC01.
-
-Windows installation and server-role configuration are still pending.
+The VM appears in UTM as AU-DC01 and successfully boots into
+Windows Server. Installation and initial network checks are
+documented in [Windows installation and initial checks](02-windows-installation.md).
 
 ## What I learned
 UTM creates and runs the virtual computer.
