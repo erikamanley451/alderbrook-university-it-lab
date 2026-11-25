@@ -20,7 +20,7 @@ access to resources, and troubleshooting common IT problems.
 - [x] Created the server VM
 - [x] Installed Windows Server
 - [x] Configured Active Directory and DNS
-- [ ] Created fictional university users and groups
+- [x] Created fictional university users and groups
 - [ ] Configured and tested folder permissions
 - [ ] Documented troubleshooting exercises
 - [ ] Completed a PowerShell automation task
@@ -29,6 +29,7 @@ access to resources, and troubleshooting common IT problems.
 - [VM setup](docs/01-vm-setup.md)
 - [Windows installation and initial checks](docs/02-windows-installation.md)
 - [Network configuration, Active Directory, and DNS](docs/03-active-directory-and-dns.md)
+- [University users and security groups](docs/04-users-and-groups.md)
 
 ## Scope
 This is a personal learning lab using fictional information.
