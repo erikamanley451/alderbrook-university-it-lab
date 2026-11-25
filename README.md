@@ -28,6 +28,7 @@ access to resources, and troubleshooting common IT problems.
 ## Documentation
 - [VM setup](docs/01-vm-setup.md)
 - [Windows installation and initial checks](docs/02-windows-installation.md)
+- [Network configuration, Active Directory, and DNS](docs/03-active-directory-and-dns.md)
 
 ## Scope
 This is a personal learning lab using fictional information.
