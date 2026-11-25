@@ -19,7 +19,7 @@ access to resources, and troubleshooting common IT problems.
 - [x] Downloaded the Windows Server installation ISO
 - [x] Created the server VM
 - [x] Installed Windows Server
-- [ ] Configured Active Directory and DNS
+- [x] Configured Active Directory and DNS
 - [ ] Created fictional university users and groups
 - [ ] Configured and tested folder permissions
 - [ ] Documented troubleshooting exercises
