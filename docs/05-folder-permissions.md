@@ -260,5 +260,4 @@ not system faults.
 
 ## Next steps
 
-Document troubleshooting examples and create a PowerShell script
-that exports university account information to CSV.
+Create a PowerShell script that exports university account information to CSV.
