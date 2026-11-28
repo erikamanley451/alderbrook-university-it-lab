@@ -30,6 +30,7 @@ access to resources, and troubleshooting common IT problems.
 - [Windows installation and initial checks](docs/02-windows-installation.md)
 - [Network configuration, Active Directory, and DNS](docs/03-active-directory-and-dns.md)
 - [University users and security groups](docs/04-users-and-groups.md)
+- [Shared folder permissions and access testing](docs/05-folder-permissions.md)
 
 ## Scope
 This is a personal learning lab using fictional information.
