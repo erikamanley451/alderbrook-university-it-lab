@@ -21,7 +21,7 @@ access to resources, and troubleshooting common IT problems.
 - [x] Installed Windows Server
 - [x] Configured Active Directory and DNS
 - [x] Created fictional university users and groups
-- [ ] Configured and tested folder permissions
+- [x] Configured and tested folder permissions
 - [ ] Documented troubleshooting exercises
 - [ ] Completed a PowerShell automation task
 
