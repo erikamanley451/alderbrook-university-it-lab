@@ -23,6 +23,8 @@ access to resources, and troubleshooting common IT problems.
 - [x] Created fictional university users and groups
 - [x] Configured and tested folder permissions
 - [x] Completed a PowerShell automation task
+- [x] Simulated employee onboarding and verified subfolder-only access
+
 
 ## Documentation
 - [VM setup](docs/01-vm-setup.md)
@@ -31,6 +33,7 @@ access to resources, and troubleshooting common IT problems.
 - [University users and security groups](docs/04-users-and-groups.md)
 - [Shared folder permissions and access testing](docs/05-folder-permissions.md)
 - [PowerShell automation and user reporting](docs/06-powershell-automation.md)
+- [Employee onboarding and subfolder access](docs/07-employee-onboarding.md)
 
 ## Scope
 This is a personal learning lab using fictional information.
