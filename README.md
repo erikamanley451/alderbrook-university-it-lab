@@ -25,6 +25,7 @@ access to resources, and troubleshooting common IT problems.
 - [x] Completed a PowerShell automation task
 - [x] Simulated employee onboarding and verified subfolder-only access
 - [x] Simulated an employee transfer and verified access changes
+- [x] Simulated employee offboarding and verified domain sign-in was blocked
 
 
 ## Documentation
@@ -36,6 +37,7 @@ access to resources, and troubleshooting common IT problems.
 - [PowerShell automation and user reporting](docs/06-powershell-automation.md)
 - [Employee onboarding and subfolder access](docs/07-employee-onboarding.md)
 - [Employee transfer and access changes](docs/08-employee-transfer.md)
+- [Employee offboarding and access removal](docs/09-employee-offboarding.md)
 
 ## Scope
 This is a personal learning lab using fictional information.
