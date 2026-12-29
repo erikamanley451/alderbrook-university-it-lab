@@ -26,6 +26,7 @@ access to resources, and troubleshooting common IT problems.
 - [x] Simulated employee onboarding and verified subfolder-only access
 - [x] Simulated an employee transfer and verified access changes
 - [x] Simulated employee offboarding and verified domain sign-in was blocked
+- [x] Configured file access auditing and verified successful and denied activity
 
 
 ## Documentation
@@ -38,6 +39,7 @@ access to resources, and troubleshooting common IT problems.
 - [Employee onboarding and subfolder access](docs/07-employee-onboarding.md)
 - [Employee transfer and access changes](docs/08-employee-transfer.md)
 - [Employee offboarding and access removal](docs/09-employee-offboarding.md)
+- [File access auditing and Security log analysis](docs/10-file-access-auditing.md)
 
 ## Scope
 This is a personal learning lab using fictional information.
