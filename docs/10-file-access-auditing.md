@@ -200,8 +200,3 @@ the share during Maya's attempted access.
 
 Verified the client-side outcomes against server-side audit records.
 
-
-## Scope
-
-This exercise verified one successful file update and one denied
-access attempt using fictional information. Logs were reviewed locally on AU-DC01. 
